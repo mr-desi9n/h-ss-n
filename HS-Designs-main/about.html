@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About Hassan Soliman | HS Designs</title>
+  <meta name="description" content="About Hassan Soliman, senior graphic designer in Cairo with over ten years of experience in brand identity, print, social media and web design.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%231f1f1f%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 font-family=%27Georgia%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27white%27%3EHS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#141414;
+      --surface:#1c1c1c;
+      --surface-alt:#1e1e1e;
+      --ink:#f5f5f5;
+      --mut:#a0a0a0;
+      --border:rgba(255,255,255,.12);
+      --border-subtle:rgba(255,255,255,.07);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--ink);font:300 17px/1.7 "IBM Plex Sans",system-ui,Arial,sans-serif;overflow-x:hidden}
+    a{color:inherit}
+
+    /* Top Bar */
+    .bar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(20px,5vw,64px);border-bottom:1px solid var(--border);background:rgba(20,20,20,.9);backdrop-filter:blur(10px)}
+    .bar a{font:600 12px/1 "IBM Plex Sans",sans-serif;letter-spacing:.14em;text-decoration:none;transition:opacity .2s}
+    .bar a:hover{opacity:.7}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+    .mono{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:1.5rem;border:1.5px solid var(--ink);padding:0 7px;line-height:1.25}
+    .bt{font-size:.72rem;line-height:1.05;font-weight:400;letter-spacing:.04em}
+
+    .wrap{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+
+    /* Hero */
+    .hero{padding:clamp(64px,10vw,128px) 0 clamp(44px,6vw,72px)}
+    .eyebrow{font:600 12px/1 "IBM Plex Sans",sans-serif;letter-spacing:.18em;color:var(--mut);margin-bottom:24px;text-transform:uppercase}
+    h1{font:300 clamp(52px,9.5vw,120px)/.95 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em}
+    h1 em{font-style:italic;font-weight:400}
+    .lead{max-width:740px;margin-top:32px;font-size:clamp(18px,2vw,22px);line-height:1.6;color:#cfcfcf}
+
+    /* Sections */
+    .sec{padding:clamp(48px,6vw,84px) 0;border-top:1px solid var(--border)}
+    .grid{display:grid;grid-template-columns:260px 1fr;gap:clamp(24px,5vw,72px);align-items:start}
+    h2{font:600 12px/1.4 "IBM Plex Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+    .grid p+p{margin-top:18px}
+    .story p{color:#d8d8d8;max-width:68ch}
+
+    /* Facts */
+    .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:28px}
+    .facts div{padding:20px 0;border-left:1px solid var(--border);padding-left:20px}
+    .facts b{display:block;font:300 clamp(40px,5vw,64px)/1 "Cormorant Garamond",Georgia,serif;color:var(--ink);margin-bottom:8px}
+    .facts span{font-size:12px;color:var(--mut);letter-spacing:.1em}
+
+    /* 02: How I Work - Informative Infographic Cards */
+    .work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:36px;flex-wrap:wrap}
+    .work-sub{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.6rem,3vw,2.3rem);font-weight:300;line-height:1.2;max-width:620px;color:var(--ink)}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .pcard{position:relative;background:var(--surface);border:1px solid var(--border);padding:28px 24px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:22px;transition:border-color .28s,transform .28s,background .28s}
+    .pcard:hover{border-color:rgba(255,255,255,.35);background:#222;transform:translateY(-3px)}
+    .pcard-top{display:flex;justify-content:space-between;align-items:center}
+    .pcard-num{font-family:"Cormorant Garamond",Georgia,serif;font-size:2.4rem;font-weight:300;line-height:1;color:var(--ink)}
+    .pcard-icon{width:34px;height:34px;border:1px solid var(--border);border-radius:50%;display:grid;place-items:center;color:var(--mut)}
+    .pcard h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.7rem;font-weight:400;line-height:1.15;margin:0 0 10px;color:var(--ink)}
+    .pcard p{font-size:.92rem;line-height:1.6;color:var(--mut);margin:0}
+    .pcard-foot{padding-top:14px;border-top:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#cfcfcf}
+    .pcard-arrow{color:var(--mut)}
+
+    /* 04: What I Do - Animated Marquee Line (matching homepage .ticker) */
+    .what-sec{padding:clamp(44px,5vw,68px) 0 0;border-top:1px solid var(--border)}
+    .what-label{margin-bottom:16px}
+    .ticker{overflow:hidden;white-space:nowrap;padding:24px 0;border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border)}
+    .tk{display:inline-block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:clamp(1.9rem,4vw,3.2rem);letter-spacing:.02em;color:var(--ink);animation:mq 48s linear infinite}
+    .ticker:hover .tk{animation-play-state:paused}
+    @keyframes mq{to{transform:translateX(-50%)}}
+
+    /* 03: CTA Section */
+    .cta-box{background:var(--surface);border:1px solid var(--border);padding:clamp(32px,5vw,56px);display:flex;flex-direction:column;gap:28px}
+    .cta-lead{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:clamp(1.8rem,3.4vw,2.8rem);line-height:1.18;max-width:26ch;color:var(--ink)}
+    .cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border:1px solid var(--ink);font:600 12px/1 "IBM Plex Sans",sans-serif;letter-spacing:.14em;text-decoration:none;transition:background .25s,color .25s,border-color .25s}
+    .btn:hover{background:var(--ink);color:#141414}
+    .btn.solid{background:var(--ink);color:#141414}
+    .btn.solid:hover{background:#cfcfcf;border-color:#cfcfcf}
+
+    /* 03: "Drop a line" Footer Contact Band (matching case study pages) */
+    .cs-contact{background:var(--surface-alt);border-top:1px solid var(--border);padding:72px clamp(20px,5vw,64px) 64px;color:var(--ink)}
+    .cs-contact-inner{max-width:1032px;margin:0 auto}
+    .cs-drop{font-size:.72rem;letter-spacing:.14em;font-weight:400;color:var(--mut);margin:0 0 14px}
+    .cs-email{display:inline-block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(1.7rem,3vw,2.45rem);line-height:1.15;color:var(--ink);text-decoration:none;margin:0 0 22px}
+    .cs-email:hover{text-decoration:underline}
+    .cs-phones{margin:0 0 42px}
+    .cs-phones a{display:inline-block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.3;color:#d8d8d8;text-decoration:none;letter-spacing:.02em}
+    .cs-phones a:hover{text-decoration:underline}
+    .cs-socials{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+    .cs-socials a{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-size:.82rem;font-weight:400;color:#d8d8d8;transition:opacity .2s}
+    .cs-socials a:hover{opacity:.65}
+
+    footer{padding:26px clamp(20px,5vw,64px);background:#0d0d0d;border-top:1px solid var(--border-subtle);color:#8a8a8a;font-size:.8rem;text-align:center}
+
+    @media(max-width:980px){
+      .process-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:760px){
+      .grid{grid-template-columns:1fr}
+      .process-grid{grid-template-columns:1fr}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .tk{animation:none}
+      *{transition:none!important}
+    }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html"><span class="mono">HS</span><span class="bt">HS<br>Designs</span></a>
+    <a href="index.html#about">&larr; BACK TO HOME</a>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="hero">
+        <p class="eyebrow">ABOUT ME</p>
+        <h1>Hassan<br><em>Soliman</em></h1>
+        <p class="lead">Senior graphic designer and founder of HS Designs, based in Cairo, Egypt, building brands and print work for businesses across Egypt and the Gulf.</p>
+      </div>
+
+      <section class="sec facts" aria-label="At a glance">
+        <div><b>10+</b><span>YEARS OF EXPERIENCE</span></div>
+        <div><b>90+</b><span>LOGOS &amp; MARKS</span></div>
+        <div><b>30+</b><span>PROJECTS ON BEHANCE</span></div>
+        <div><b>6</b><span>CORE DISCIPLINES</span></div>
+      </section>
+
+      <section class="sec grid">
+        <h2>Who I am</h2>
+        <div class="story">
+          <p>I'm Hassan Soliman, a senior graphic designer with over ten years of experience across agencies and in-house teams. I founded HS Designs in Cairo to work directly with business owners and marketing teams who want design that is clear, consistent and ready to use.</p>
+          <p>My work spans brand identity, logo design, print and packaging, catalogs and company profiles, social media, and web design. Clients have included Caffe Bene, Najdiya Coffee, ALU Capital, RE/MAX, Yungberry, TS Trucks and many more.</p>
+        </div>
+      </section>
+
+      <section class="sec" aria-labelledby="how-i-work-heading">
+        <div class="work-head">
+          <h2 id="how-i-work-heading">How I work</h2>
+          <p class="work-sub">A clear, four-stage workflow from first brief to production-ready handover.</p>
+        </div>
+        <div class="process-grid">
+          <article class="pcard">
+            <div>
+              <div class="pcard-top">
+                <span class="pcard-num">01</span>
+                <span class="pcard-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"/><circle cx="12" cy="17" r=".5" fill="currentColor"/></svg>
+                </span>
+              </div>
+              <h3>Listen</h3>
+              <p>Every project starts with understanding your business, your audience and what the design needs to do.</p>
+            </div>
+            <div class="pcard-foot"><span>Discovery &amp; Brief</span><span class="pcard-arrow">&rarr;</span></div>
+          </article>
+
+          <article class="pcard">
+            <div>
+              <div class="pcard-top">
+                <span class="pcard-num">02</span>
+                <span class="pcard-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><path d="M13 17h8M17 13v8"/></svg>
+                </span>
+              </div>
+              <h3>Build the system</h3>
+              <p>Logos, color, typography and layouts designed as one visual system that holds together across every touchpoint.</p>
+            </div>
+            <div class="pcard-foot"><span>Identity &amp; Layout</span><span class="pcard-arrow">&rarr;</span></div>
+          </article>
+
+          <article class="pcard">
+            <div>
+              <div class="pcard-top">
+                <span class="pcard-num">03</span>
+                <span class="pcard-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                </span>
+              </div>
+              <h3>Prepare for production</h3>
+              <p>Print-ready artwork, correct specifications and organized files, so nothing is lost between design and delivery.</p>
+            </div>
+            <div class="pcard-foot"><span>Pre-Press &amp; Specs</span><span class="pcard-arrow">&rarr;</span></div>
+          </article>
+
+          <article class="pcard">
+            <div>
+              <div class="pcard-top">
+                <span class="pcard-num">04</span>
+                <span class="pcard-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </span>
+              </div>
+              <h3>Deliver files you can use</h3>
+              <p>Final handover includes everything your team or printer needs to keep the brand consistent.</p>
+            </div>
+            <div class="pcard-foot"><span>Ready Handover</span><span class="pcard-arrow">&#10003;</span></div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <section class="what-sec" aria-label="What I do">
+      <div class="wrap">
+        <h2 class="what-label">What I do</h2>
+      </div>
+      <div class="ticker">
+        <div class="tk">BRAND IDENTITY &ndash; LOGO DESIGN &ndash; PRINT &amp; PACKAGING &ndash; CATALOGS &amp; COMPANY PROFILES &ndash; SOCIAL MEDIA &ndash; WEB DESIGN &ndash; BRAND GUIDELINES &ndash; POSTERS &amp; EDITORIAL &ndash; BRAND IDENTITY &ndash; LOGO DESIGN &ndash; PRINT &amp; PACKAGING &ndash; CATALOGS &amp; COMPANY PROFILES &ndash; SOCIAL MEDIA &ndash; WEB DESIGN &ndash; BRAND GUIDELINES &ndash; POSTERS &amp; EDITORIAL &ndash; </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="sec" aria-label="Start a project">
+        <div class="cta-box">
+          <h2>Let&rsquo;s talk</h2>
+          <p class="cta-lead">Have a project in mind? Tell me about it and I&rsquo;ll get back to you.</p>
+          <div class="cta-actions">
+            <a class="btn solid" href="mailto:h.solimanwork@gmail.com">EMAIL ME &rarr;</a>
+            <a class="btn" href="https://wa.me/201555250050" target="_blank" rel="noopener">WHATSAPP &rarr;</a>
+            <a class="btn" href="index.html#projects">VIEW PROJECTS &rarr;</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="cs-contact" aria-label="Contact details">
+      <div class="cs-contact-inner">
+        <p class="cs-drop">DROP A LINE</p>
+        <a class="cs-email" href="mailto:h.solimanwork@gmail.com">h.solimanwork@gmail.com</a>
+        <div class="cs-phones">
+          <a href="https://wa.me/201555250050" target="_blank" rel="noopener">+20 155 525 0050</a>
+        </div>
+        <div class="cs-socials">
+          <a href="https://www.instagram.com/mrdesi9n" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            <span>mrdesi9n</span>
+          </a>
+          <a href="https://www.behance.net/mrdesi9n" target="_blank" rel="noopener">
+            <svg width="20" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 7h-7V5h7v2zm-1.7 8.1c-.4.9-1.4 1.4-2.6 1.4-1.6 0-2.8-1-3-2.5h7.6c.1-.4.1-.9.1-1.3 0-2.9-1.9-5-4.8-5-3 0-5 2.2-5 5.3 0 3.2 2 5.2 5.1 5.2 2.3 0 4-1.1 4.6-3.1h-2zm-2.7-5.4c1.3 0 2.3.8 2.5 2.2h-5.1c.2-1.4 1.2-2.2 2.6-2.2zM8.3 18c2.6 0 4.3-1.3 4.3-3.5 0-1.5-.8-2.6-2.2-3 1.1-.5 1.7-1.4 1.7-2.6 0-2-1.5-3.1-4-3.1H2V18h6.3zM4.6 7.9h3c1.2 0 1.9.5 1.9 1.4 0 1-.7 1.5-2 1.5H4.6V7.9zm0 4.8h3.3c1.4 0 2.2.6 2.2 1.7 0 1.1-.8 1.6-2.2 1.6H4.6v-3.3z"/></svg>
+            <span>behance.net/mrdesi9n</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 HS Designs &middot; Hassan Soliman &middot; Cairo, Egypt</footer>
+</body>
+</html>
